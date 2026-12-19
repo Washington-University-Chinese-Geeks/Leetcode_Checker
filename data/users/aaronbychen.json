@@ -5,14 +5,20 @@
     "total_active_days": 26
   },
   "display_name": "aronic",
-  "last_updated": "2026-12-18T13:47:56.781153+00:00",
+  "last_updated": "2026-12-19T13:11:36.760137+00:00",
   "leetcode_username": "aaronbychen",
   "plan": {
     "end_date": "2027-06-01",
     "start_date": "2025-01-21",
     "submissions_in_period": 0
   },
-  "profile": null,
+  "profile": {
+    "country_name": null,
+    "ranking": 958826,
+    "real_name": "Aaron",
+    "reputation": 0,
+    "user_avatar": "https://assets.leetcode.com/users/aaronbychen/avatar_1719996991.png"
+  },
   "recent_submissions": [
     {
       "id": "2211277277",
